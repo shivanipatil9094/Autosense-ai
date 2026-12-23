@@ -1,0 +1,1 @@
+["rpm", "speed", "coolant_temp", "engine_load", "throttle_position", "intake_temp", "maf", "voltage", "dtc_count", "thermal_delta", "maf_per_load", "rpm_speed_ratio", "throttle_load_delta", "low_voltage_flag", "overheating_flag", "has_dtc"]
